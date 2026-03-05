@@ -1,9 +1,7 @@
 fun_asr_nano:  # the name after command: --model $name
   class: audio_evals.models.fun_asr_nano.FunASRNanoModel
   args: 
-    path: "FunAudioLLM/Fun-ASR-Nano-2512"
-    is_chat: false
+    # path: "/home/arda/kai/LenovoSmartMeeting/Fun-ASR-Nano-2512"
+    path: "/home/arda/kai/LenovoSmartMeeting/Fun-ASR/outputs"
+    # path: "FunAudioLLM/Fun-ASR-Nano-2512"
     device: "cuda:0"
-    sample_params:
-      language: "中文"
-      itn: true
