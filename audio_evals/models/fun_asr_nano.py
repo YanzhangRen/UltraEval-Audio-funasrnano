@@ -22,8 +22,8 @@ class FunASRNanoModel(OfflineModel):
             trust_remote_code=True, # 允许加载
             remote_code="/home/arda/kai/LenovoSmartMeeting/Fun-ASR/model.py",
             device=device,
-            vad_model="fsmn-vad",
-            vad_kwargs={"max_single_segment_time": 30000},
+            # vad_model="fsmn-vad",
+            # vad_kwargs={"max_single_segment_time": 30000},
         )
         # Disable dither for deterministic inference (dither is for training only)
         model.kwargs["frontend"].dither = 0.0
